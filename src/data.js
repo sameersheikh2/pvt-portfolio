@@ -12,51 +12,51 @@ export const data = {
       {
         name: "Lead and Contact Enrichment",
         description:
-          "Enhance leads and contacts with verified emails, phone numbers, social profiles, job titles, and comprehensive account data including firmographics, technographics, and intent signals for superior lead quality and targeted outreach.",
+          "Enhance your leads and contacts with comprehensive research, verified data, and outsourcing support to streamline your outreach and improve conversion rates through efficient data management.",
       },
       {
         name: "Third Party Data Cleaning",
         description:
-          "Clean and standardize data from third-party sources, removing duplicates and correcting inaccuracies for reliable integration.",
+          "Outsource data cleaning processes to ensure third-party sources are standardized, duplicates removed, and integrated seamlessly into your systems for reliable business operations.",
       },
     ],
     crm_management_and_cleansing: [
       {
         name: "Salesforce",
         description:
-          "Optimize Salesforce CRM with data hygiene, deduplication, and enrichment to ensure clean, actionable customer insights.",
+          "Optimize Salesforce CRM through outsourced data hygiene services, including deduplication and enrichment, to maintain clean, actionable insights for your sales teams.",
       },
       {
         name: "HubSpot",
         description:
-          "Maintain HubSpot data integrity through cleansing, enrichment, and automation to enhance marketing and sales workflows.",
+          "Leverage outsourcing for HubSpot data integrity, cleansing, and automation to enhance marketing workflows and ensure consistent performance in your campaigns.",
       },
     ],
     data_solutions: [
       {
         name: "Data Enrichment",
         description:
-          "Append missing data points to existing records using AI and human verification for comprehensive datasets.",
+          "Outsource data enrichment tasks to append missing information using human expertise and AI, creating comprehensive datasets that support informed business decisions.",
       },
       {
         name: "Data Entry",
         description:
-          "Accurate manual data entry services for capturing and organizing information from various sources into structured formats.",
+          "Entrust accurate data entry outsourcing services to capture and organize information from various sources into structured formats, freeing your team for strategic tasks.",
       },
       {
         name: "Data Collection",
         description:
-          "Gather data from public and private sources, ensuring compliance and relevance for your business needs.",
+          "Outsource data collection from public and private sources, ensuring compliance and relevance, to build robust datasets for e-commerce and marketing needs.",
       },
       {
         name: "Data Categorization",
         description:
-          "Classify and tag data into categories for better organization, analysis, and retrieval.",
+          "Utilize outsourcing for data classification and tagging services to improve organization, analysis, and retrieval, making your data more accessible and actionable.",
       },
       {
         name: "Data Deduplication",
         description:
-          "Identify and remove duplicate records across databases to maintain data quality and avoid redundancies.",
+          "Outsource deduplication processes to identify and remove duplicate records, maintaining data quality and preventing redundancies in your databases.",
       },
     ],
   },

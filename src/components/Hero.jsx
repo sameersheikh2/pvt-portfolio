@@ -1,6 +1,9 @@
-const Hero = () => {
+const Hero = ({ id }) => {
   return (
-    <section className="py-20 pt-20 px-6 bg-linear-to-r from-blue-50 to-transparent">
+    <section
+      id={id}
+      className="py-20 pt-20 px-6 bg-linear-to-r from-blue-50 to-transparent"
+    >
       <div className="container mx-auto flex items-center">
         <div className="w-1/2 pr-8 text-center md:text-left">
           <h1 className="text-4xl md:text-6xl font-bold mb-4">

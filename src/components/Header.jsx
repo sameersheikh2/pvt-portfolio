@@ -8,19 +8,19 @@ const Header = () => {
           Private Portfolio
         </div>
         <nav className="hidden md:flex space-x-6">
-          <a href="#" className="text-gray-700 hover:text-blue-600">
+          <a href="#home" className="text-gray-700 hover:text-blue-600">
             Home
           </a>
-          <a href="#" className="text-gray-700 hover:text-blue-600">
+          <a href="#solutions" className="text-gray-700 hover:text-blue-600">
             Solutions
           </a>
-          <a href="#" className="text-gray-700 hover:text-blue-600">
+          <a href="#services" className="text-gray-700 hover:text-blue-600">
             Services
           </a>
-          <a href="#" className="text-gray-700 hover:text-blue-600">
+          <a href="#pricing" className="text-gray-700 hover:text-blue-600">
             Pricing
           </a>
-          <a href="#" className="text-gray-700 hover:text-blue-600">
+          <a href="#resources" className="text-gray-700 hover:text-blue-600">
             Resources
           </a>
         </nav>

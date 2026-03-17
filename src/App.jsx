@@ -11,13 +11,13 @@ const App = () => {
   return (
     <div>
       <Header />
-      <Hero />
+      <Hero id="home" />
       <div className="pt-16 px-6">
-        <Services />
-        <ValueProps />
-        <FAQ />
+        <Services id="services" />
+        <ValueProps id="solutions" />
+        <FAQ id="resources" />
       </div>
-      <CTA />
+      <CTA id="pricing" />
       <Footer />
     </div>
   );

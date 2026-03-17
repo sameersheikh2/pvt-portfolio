@@ -1,8 +1,8 @@
 import React from "react";
 
-const ValueProps = () => {
+const ValueProps = ({ id = "" }) => {
   return (
-    <section className="py-20 bg-white">
+    <section id={id} className="py-20 bg-white">
       <div className="container mx-auto px-6 text-center">
         <h2 className="text-2xl md:text-xl font-bold mb-4">Why choose us</h2>
         <h2 className="text-3xl md:text-[3rem] font-bold mb-8">

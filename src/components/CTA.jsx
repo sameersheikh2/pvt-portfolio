@@ -1,6 +1,6 @@
-const CTA = () => {
+const CTA = ({ id = "" }) => {
   return (
-    <section className="py-20 bg-blue-600 text-white text-center">
+    <section id={id} className="py-20 bg-blue-600 text-white text-center">
       <div className="container mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">
           Ready to get started?
